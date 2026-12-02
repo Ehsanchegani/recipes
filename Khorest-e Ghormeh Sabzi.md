@@ -2,6 +2,7 @@
 ## Ingredients
 * Khoresht
 * Sabzi
+* Ghormeh
 ## Instructions
 1. Cook
 2. Eat
